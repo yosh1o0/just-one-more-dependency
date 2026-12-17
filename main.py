@@ -4,8 +4,8 @@ import os
 from pathlib import Path
 
 LINE = (
-    "I just need one more dependency: the one that tells me which of "
-    "the other 400 packages I actually use."
+    "Please, just one more: it only formats dates, and its 214 "
+    "transitive dependencies are mostly there for moral support."
 )
 
 
